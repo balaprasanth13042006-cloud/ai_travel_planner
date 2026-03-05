@@ -1,0 +1,5 @@
+{
+  "name": "AI Student Travel Planner",
+  "description": "A budget-friendly travel itinerary generator for students using Gemini AI and Google Maps grounding.",
+  "requestFramePermissions": ["geolocation"]
+}
